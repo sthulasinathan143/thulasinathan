@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thulasinathan S — Digital Portfolio</title>
+  <meta name="description" content="Portfolio website showcasing Thulasinathan S's details, certificates, IBM skills, expertise, and contact information." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: linear-gradient(-45deg, #1e3c72, #2a5298, #0f2027, #203a43);
+      --card: rgba(0,0,0,0.4);
+      --muted: #d0d3dc;
+      --accent: #4db8ff; /* bright blue accent */
+      --radius: 16px;
+      color-scheme: dark;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial;
+      background: var(--bg);
+      background-size: 400% 400%;
+      background-attachment: fixed;
+      color: #fff;
+      text-align: center;
+
+      /* animation */
+      animation: gradientBG 12s ease infinite;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container { max-width: 900px; margin: 40px auto; padding: 28px; }
+
+    header { display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 10px; margin-bottom: 30px; }
+    .logo { width: 60px; height: 60px; border-radius: 12px; background: var(--accent); display: flex; align-items: center; justify-content: center; font-weight: 700; color: #000; font-size: 20px; }
+    nav a { margin: 0 10px; color: var(--muted); text-decoration: none; font-weight: 600; }
+    nav a:hover { color: var(--accent); }
+
+    .hero-card { background: var(--card); padding: 28px; border-radius: var(--radius); backdrop-filter: blur(6px); margin-top: 20px; }
+    h1 { font-size: 32px; margin: 0 0 10px; }
+    p.lead { color: var(--muted); margin: 0 0 18px; font-size: 18px; }
+    .btn { padding: 10px 16px; border-radius: 12px; border: 0; cursor: pointer; font-weight: 600; background: var(--accent); color: #000; }
+
+    .section { margin-top: 40px; }
+    .section h2 { margin: 0 0 16px; font-size: 26px; color: var(--accent); }
+
+    .list-item { background: var(--card); padding: 16px; border-radius: 12px; margin: 8px 0; text-align: left; }
+    .skills { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 10px; }
+    .skill { padding: 8px 10px; border-radius: 999px; background: rgba(255,255,255,0.1); font-weight: 600; color: #fff; }
+
+    footer { margin-top: 50px; padding: 18px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">TS</div>
+      <h1>Thulasinathan S</h1>
+      <p class="lead">Web Developer • Designer • Problem Solver</p>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#ibmskills">IBM Skills</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <section id="about" class="section">
+        <h2>About Me</h2>
+        <div class="hero-card">
+          <p class="lead">I am Thulasinathan S, a passionate web developer dedicated to crafting seamless and responsive user experiences. I have hands-on experience in front-end and back-end development, creating projects with HTML, CSS, JavaScript, React, and Node.js. I enjoy solving real-world problems with clean and efficient code, continuously exploring new technologies to stay ahead in the ever-changing tech world.</p>
+        </div>
+      </section>
+
+      <section id="certificates" class="section">
+        <h2>Certificates</h2>
+        <div class="list-item">Full Stack Development — Certified in MERN Stack development, covering front-end, back-end, and database integration.</div>
+        <div class="list-item">JavaScript Mastery — Advanced JavaScript concepts, asynchronous programming, and optimization techniques.</div>
+        <div class="list-item">Responsive Web Design — Expertise in creating mobile-friendly layouts and cross-browser compatibility.</div>
+      </section>
+
+      <section id="ibmskills" class="section">
+        <h2>IBM Skills</h2>
+        <div class="list-item">Completed IBM SkillsBuild Program on Cloud Computing, AI, and Data Science fundamentals.</div>
+        <div class="list-item">Applied Design Thinking methodologies to solve complex problems with innovative solutions.</div>
+        <div class="list-item">Learned cybersecurity essentials, preparing for secure coding and application development.</div>
+      </section>
+
+      <section id="skills" class="section">
+        <h2>Skills</h2>
+        <div class="hero-card">
+          <p>These are my core technical skills that I use to build and maintain projects:</p>
+          <div class="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">React</span>
+            <span class="skill">Node.js</span>
+            <span class="skill">MongoDB</span>
+            <span class="skill">Git & GitHub</span>
+            <span class="skill">Responsive Design</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <h2>Contact</h2>
+        <div class="hero-card">
+          <p class="lead">Let's connect! If you want to collaborate or have any queries, you can reach out via email or use the form below.</p>
+          <form style="margin-top:12px" onsubmit="event.preventDefault(); submitContact();">
+            <input required placeholder="Your name" id="name" style="width:100%;margin-bottom:8px;padding:10px;border-radius:10px;border:0;background:rgba(255,255,255,0.1);color:inherit">
+            <input required type="email" placeholder="Your email" id="email" style="width:100%;margin-bottom:8px;padding:10px;border-radius:10px;border:0;background:rgba(255,255,255,0.1);color:inherit">
+            <textarea required id="message" placeholder="Write your message" style="width:100%;margin-bottom:8px;padding:12px;border-radius:12px;border:0;background:rgba(255,255,255,0.1);color:inherit;min-height:120px"></textarea>
+            <button class="btn" type="submit">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Thulasinathan S — All Rights Reserved
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function submitContact(){
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const subject = encodeURIComponent('Portfolio Contact from ' + name);
+      const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
+      window.location.href = 'mailto:thulasinathans@example.com?subject=' + subject + '&body=' + body;
+    }
+  </script>
+</body>
+</html>
